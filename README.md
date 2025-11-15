@@ -1,2 +1,2 @@
 # AplikasiKeuanganPribadi
-UTS - Muhammad Zaini (2310010302)
+Muhammad Zaini - 2310010302 - UTS
